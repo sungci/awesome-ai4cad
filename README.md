@@ -1,9 +1,9 @@
 <!--
 repo: awesome-ai4cad
 scope: AI methods for Computer-Aided Design (2018-2026)
-catalog_entries: 723
-deduplicated_registry_records: 638
-registry_records_2024_2026: 496
+catalog_entries: 724
+deduplicated_registry_records: 639
+registry_records_2024_2026: 497
 entry_format: "Markdown list item with title, authors, venue/year, and Paper URL"
 validation: "python3 scripts/validate_catalog.py"
 -->
@@ -12,8 +12,8 @@ validation: "python3 scripts/validate_catalog.py"
 
 > A curated catalog of papers, datasets, and resources on AI for Computer-Aided Design.
 
-![Catalog](https://img.shields.io/badge/Catalog-723_entries-blue)
-![Registry](https://img.shields.io/badge/Registry-638_unique_records-green)
+![Catalog](https://img.shields.io/badge/Catalog-724_entries-blue)
+![Registry](https://img.shields.io/badge/Registry-639_unique_records-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ---
@@ -180,6 +180,7 @@ AI methods for interpreting, analyzing, and generating 2D engineering drawings, 
 
 ### Drawing Understanding and Benchmarks
 
+- **CivilCADBench: Benchmarking Multimodal LLMs for Understanding, Reconstructing, and Designing Civil Engineering Drawing Sets** — Evaluates drawing comprehension, editable DXF reconstruction, and parameter-driven design on real bridge and tunnel drawing sets. *Zelin Zheng, Difei Wu, Xinyan Liu et al., arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.28853)]
 - **AECV-Bench** — Benchmarks multimodal models on understanding architectural and engineering construction drawings. *Aleksei Kondratenko, Mussie Birhane, Houssame E. Hsain et al., arXiv 2026*. [[Paper](https://arxiv.org/abs/2601.04819)]
 - **AEC-Bench** — Evaluates agentic AI systems on multimodal tasks in architecture, engineering, and construction. *Harsh Mankodiya, Chase Gallik, Theodoros Galanos et al., arXiv 2026*. [[Paper](https://arxiv.org/abs/2603.29199)]
 - **Blueprint** — Multimodal retrieval system for complex engineering drawings and technical documents. *Authors, arXiv 2026*. [[Paper](https://arxiv.org/abs/2602.13345)]
@@ -1100,9 +1101,9 @@ This repository intentionally separates three denominators:
 
 | Denominator | Current Count | Source |
 |---|---:|---|
-| Markdown catalog entries | 709 | `README.md` list entries |
-| Deduplicated registry records | 638 | `research/papers/*.jsonl` |
-| Registry records dated 2024-2026 | 496 | `research/papers/*.jsonl` |
+| Markdown catalog entries | 724 | `README.md` list entries |
+| Deduplicated registry records | 639 | `research/papers/*.jsonl` |
+| Registry records dated 2024-2026 | 497 | `research/papers/*.jsonl` |
 
 Use these terms explicitly when citing counts. Do not collapse them into an undefined "papers" total.
 

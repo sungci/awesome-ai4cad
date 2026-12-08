@@ -20,9 +20,9 @@ SURVEY_FILES = [
 ]
 
 EXPECTED = {
-    "readme_entries": 723,
-    "jsonl_dedup_records": 638,
-    "jsonl_2024_2026_records": 496,
+    "readme_entries": 724,
+    "jsonl_dedup_records": 639,
+    "jsonl_2024_2026_records": 497,
 }
 
 BANNED_PATTERNS = {
