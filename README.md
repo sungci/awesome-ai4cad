@@ -2,7 +2,7 @@
 repo: awesome-ai4cad
 scope: AI methods for Computer-Aided Design (2018-2026)
 catalog_entries: 724
-deduplicated_registry_records: 639
+deduplicated_registry_records: 638
 registry_records_2024_2026: 497
 entry_format: "Markdown list item with title, authors, venue/year, and Paper URL"
 validation: "python3 scripts/validate_catalog.py"
@@ -13,7 +13,7 @@ validation: "python3 scripts/validate_catalog.py"
 > A curated catalog of papers, datasets, and resources on AI for Computer-Aided Design.
 
 ![Catalog](https://img.shields.io/badge/Catalog-724_entries-blue)
-![Registry](https://img.shields.io/badge/Registry-639_unique_records-green)
+![Registry](https://img.shields.io/badge/Registry-638_unique_records-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ---
@@ -80,13 +80,13 @@ AI for CAD
 
 Overview and survey papers covering AI for CAD and related 3D generation domains.
 
-- **3D Shape Generation: A Survey** — Surveys methods and benchmarks for 3D shape generation across representations. *Zibo Zhao et al., arXiv 2025*. [[Paper](https://arxiv.org/abs/2506.22678)]
-- **A Survey on Deep Learning in 3D CAD Reconstruction** — Reviews deep learning approaches for reconstructing 3D CAD models from various inputs. *Ding et al., Applied Sciences (MDPI) 2025*. [[Paper](https://arxiv.org/abs/2504.12562)]
+- **3D Shape Generation: A Survey** — Surveys methods and benchmarks for 3D shape generation across representations. *Nicolas Caytuiro and Ivan Sipiran, arXiv 2025*. [[Paper](https://arxiv.org/abs/2506.22678)]
+- **A Survey on Deep Learning in 3D CAD Reconstruction** — Reviews deep learning approaches for reconstructing 3D CAD models from various inputs. *Ruiquan Lin et al., Applied Sciences 2025*. [[Paper](https://doi.org/10.3390/app15126681)]
 - **Advances in 3D Generation: A Survey** — Comprehensive survey of recent advances in 3D content generation techniques. *Xiaoyu Li et al., arXiv 2024*. [[Paper](https://arxiv.org/abs/2401.17807)]
 - **Diffusion Models in 3D Vision: A Survey** — Surveys applications of diffusion models to 3D vision tasks. *Zhen Wang et al., arXiv 2024*. [[Paper](https://arxiv.org/abs/2410.04738)]
 - **A Survey On Text-to-3D Contents Generation In The Wild** — Reviews text-to-3D generation methods for open-domain content creation. *Chenhan Jiang et al., arXiv 2024*. [[Paper](https://arxiv.org/abs/2405.09431)]
-- **Applications of Artificial Intelligence in the AEC Industry: A Review** — Reviews AI applications in architecture, engineering, and construction workflows. *Zheng et al., Journal of Asian Architecture and Building Engineering 2024*. [[Paper](https://doi.org/10.1080/13467581.2024.2346257)]
-- **LLM4CAD: Multi-Modal Large Language Models for 3D Computer-Aided Design Generation** — Proposes using multi-modal LLMs for generating 3D CAD models. *Various, ASME IDETC-CIE 2024*. [[Paper](https://arxiv.org/abs/2501.10401)]
+- **Applications of Artificial Intelligence in the AEC Industry: A Review and Future Outlook** — Reviews AI applications in architecture, engineering, and construction workflows. *Huimin Li et al., Journal of Asian Architecture and Building Engineering (online 2024; issue 2025)*. [[Paper](https://doi.org/10.1080/13467581.2024.2343800)]
+- **LLM4CAD: Multi-Modal Large Language Models for 3D Computer-Aided Design Generation** — Proposes using multi-modal LLMs for generating 3D CAD models. *Xingang Li, Yuewan Sun, and Zhenghui Sha, ASME IDETC/CIE 2024*. [[Paper](https://idetc.secure-platform.com/a/solicitations/228/sessiongallery/17387/application/143740)]
 
 ---
 
@@ -317,7 +317,7 @@ Methods for generating parametric 3D CAD models from various inputs including te
 ### Autoregressive Sequence Models
 
 - **AGDC: Autoregressive Generation of Variable-Length Sequences with Joint Discrete and Continuous Spaces** — Proposes autoregressive generation handling variable-length sequences in joint discrete-continuous parameter spaces. *Yeonsang Shin, Insoo Kim, Bongkeun Kim et al., arXiv 2026*. [[Paper](https://arxiv.org/abs/2601.05680)]
-- **Position: You Can't Manufacture a NeRF** — Argues that implicit neural representations are insufficient for downstream CAD manufacturing workflows. *Kimmel et al., ICML 2025*. [[Paper](https://arxiv.org/abs/2501.13104)]
+- **Position: You Can't Manufacture a NeRF** — Argues that implicit neural representations are insufficient for downstream CAD manufacturing workflows. *Kimmel et al., ICML 2025*. [[Paper](https://proceedings.mlr.press/v267/kimmel25a.html)]
 - **CAD-SIGNet: CAD Language Inference from Point Clouds using Layer-wise Sketch Instance Guided Attention** — Infers CAD modeling sequences from point clouds using sketch-instance-guided attention layers. *Mohammad Sadil Khan, Elona Dupont, Sk Aziz Ali et al., CVPR 2024*. [[Paper](https://arxiv.org/abs/2402.17678)]
 - **FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-tuned Large Language Models** — Enables controllable CAD generation through fine-tuned large language models in a unified framework. *Zhanwei Zhang, Shizhao Sun, Wenxiao Wang et al., ICLR 2025*. [[Paper](https://arxiv.org/abs/2411.05823)]
 - **Img2CAD: Conditioned 3D CAD Model Generation from Single Image with Structured Visual Geometry** — Generates 3D CAD models from single images using structured visual geometry conditioning. *Authors, arXiv 2024*. [[Paper](https://arxiv.org/abs/2410.03417)]
@@ -325,7 +325,7 @@ Methods for generating parametric 3D CAD models from various inputs including te
 - **ContrastCAD: Contrastive Learning-based Representation Learning for Computer-Aided Design Models** — Learns CAD model representations through contrastive learning for downstream design tasks. *Kim et al., arXiv 2024*. [[Paper](https://arxiv.org/abs/2404.01645)]
 - **Pushing Auto-regressive Models for 3D Shape Generation at Capacity and Scalability** — Scales autoregressive models for 3D shape generation to higher capacity and larger datasets. *Qian et al., arXiv 2024*. [[Paper](https://arxiv.org/abs/2402.12225)]
 - **AGDC: Autoregressive Generation of Variable-Length Sequences with Joint Discrete and Continuous Spaces** — Proposes autoregressive generation handling variable-length sequences in joint discrete-continuous parameter spaces. *Yeonsang Shin, Insoo Kim, Bongkeun Kim et al., arXiv 2026*. [[Paper](https://arxiv.org/abs/2601.05680)]
-- **Position: You Can't Manufacture a NeRF** — Argues that implicit neural representations are insufficient for downstream CAD manufacturing workflows. *Kimmel et al., ICML 2025*. [[Paper](https://arxiv.org/abs/2501.13104)]
+- **Position: You Can't Manufacture a NeRF** — Argues that implicit neural representations are insufficient for downstream CAD manufacturing workflows. *Kimmel et al., ICML 2025*. [[Paper](https://proceedings.mlr.press/v267/kimmel25a.html)]
 - **CAD-SIGNet: CAD Language Inference from Point Clouds using Layer-wise Sketch Instance Guided Attention** — Infers CAD modeling sequences from point clouds using sketch-instance-guided attention layers. *Mohammad Sadil Khan, Elona Dupont, Sk Aziz Ali et al., CVPR 2024*. [[Paper](https://arxiv.org/abs/2402.17678)]
 - **FlexCAD: Unified and Versatile Controllable CAD Generation with Fine-tuned Large Language Models** — Enables controllable CAD generation through fine-tuned large language models in a unified framework. *Zhanwei Zhang, Shizhao Sun, Wenxiao Wang et al., ICLR 2025*. [[Paper](https://arxiv.org/abs/2411.05823)]
 - **Img2CAD: Conditioned 3D CAD Model Generation from Single Image with Structured Visual Geometry** — Generates 3D CAD models from single images using structured visual geometry conditioning. *Authors, arXiv 2024*. [[Paper](https://arxiv.org/abs/2410.03417)]
@@ -961,7 +961,7 @@ Major datasets and benchmarks used across the AI for CAD research community.
 - **DeepPatent2: A Large-Scale Benchmarking Corpus for Technical Drawing Understanding** — Offers a large-scale patent drawing benchmark for technical illustration recognition and retrieval. *Kucer et al., Scientific Data 2023*. [[Paper](https://arxiv.org/abs/2311.04098)]
 - **FloorPlanCAD: A Large-Scale CAD Drawing Dataset for Panoptic Symbol Spotting** — Introduces a large-scale floorplan CAD dataset with panoptic-level symbol annotations. *Fan et al., ICCV 2021 / TPAMI 2022*. [[Paper](https://arxiv.org/abs/2105.07147)]
 - **DeepCAD: A Deep Generative Network for Computer-Aided Design Models** — Introduces a dataset and generative model for CAD command sequence generation. *Wu et al., ICCV 2021*. [[Paper](https://arxiv.org/abs/2105.09492)]
-- **Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences** — Provides real human CAD design sequences from Autodesk Fusion 360 for reconstruction research. *Willis et al., SIGGRAPH 2021*. [[Paper](https://arxiv.org/abs/2104.01033)]
+- **Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences** — Provides real human CAD design sequences from Autodesk Fusion 360 for reconstruction research. *Willis et al., SIGGRAPH 2021*. [[Paper](https://arxiv.org/abs/2010.02392)]
 - **AutoMate: A Dataset and Learning Approach for Automatic Mating of CAD Assemblies** — Provides a dataset and methods for predicting mate constraints in CAD assemblies. *Jones et al., SIGGRAPH 2021*. [[Paper](https://arxiv.org/abs/2105.12238)]
 - **Synthetic 3D Data Generation Pipeline for Geometric Deep Learning in Architecture** — Presents a pipeline for generating synthetic 3D architectural data for deep learning. *Stojanovic et al., arXiv 2021*. [[Paper](https://arxiv.org/abs/2104.12564)]
 - **SketchGraphs: A Large-Scale Dataset for Modeling Relational Geometry in Computer-Aided Design** — Offers a large-scale dataset of parametric CAD sketches with geometric and constraint graphs. *Seff et al., ICML 2020 Workshop*. [[Paper](https://arxiv.org/abs/2007.08506)]
@@ -1102,7 +1102,7 @@ This repository intentionally separates three denominators:
 | Denominator | Current Count | Source |
 |---|---:|---|
 | Markdown catalog entries | 724 | `README.md` list entries |
-| Deduplicated registry records | 639 | `research/papers/*.jsonl` |
+| Deduplicated registry records | 638 | `research/papers/*.jsonl` |
 | Registry records dated 2024-2026 | 497 | `research/papers/*.jsonl` |
 
 Use these terms explicitly when citing counts. Do not collapse them into an undefined "papers" total.
